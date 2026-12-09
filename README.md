@@ -112,7 +112,7 @@ For professional architecture and engineering assistance, contact
 
 ## License
 
-Swell Container is licensed under the [Apache License 2.0](./LICENSE). 
+Swell Container is licensed under the [Apache License 2.0](./LICENSE).
 
 ## Releases
 
