@@ -93,6 +93,10 @@ const registry = {
 export const container = SwellContainer.init(registry);
 ```
 
+## Documentation
+
+Read the complete [Swell Container documentation](https://keith-mifsud.me/projects/swell-container/).
+
 ## Contributing
 
 Please open an issue on GitHub if you encounter any problems or have questions about using the Swell Container. We
