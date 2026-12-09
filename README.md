@@ -1,12 +1,10 @@
-<p align="center">
+<h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/swell-container-logo-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/brand/swell-container-logo.svg">
     <img alt="Swell Container" src="./assets/brand/swell-container-logo.svg" width="320">
   </picture>
-</p>
-
-# Swell Container
+</h1>
 
 [![npm version](https://badge.fury.io/js/@swell-consultancy%2Fcontainer.svg)](https://badge.fury.io/js/@swell-consultancy%2Fcontainer)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
