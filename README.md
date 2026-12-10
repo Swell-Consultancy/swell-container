@@ -1,4 +1,6 @@
-# Swell Container
+<h1 align="center">
+  <img alt="Swell Container" src="./assets/brand/swell-container-readme.svg" width="376">
+</h1>
 
 [![npm version](https://badge.fury.io/js/@swell-consultancy%2Fcontainer.svg)](https://badge.fury.io/js/@swell-consultancy%2Fcontainer)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
@@ -87,6 +89,10 @@ const registry = {
 export const container = SwellContainer.init(registry);
 ```
 
+## Documentation
+
+Read the complete [Swell Container documentation](https://keith-mifsud.me/projects/swell-container/).
+
 ## Contributing
 
 Please open an issue on GitHub if you encounter any problems or have questions about using the Swell Container. We
@@ -94,9 +100,17 @@ welcome contributions and feedback from the community to help improve the packag
 
 ## Enterprise Support
 
-Scale your business with expert support from [Keith Mifsud](https://keith-mifsud.me/collaborate/) and
-the [Swell Consultancy team](https://swell-consultancy.com). We become your partner in building systems that run your
-business. 
+Swell Container is an open-source package within the Swell Enterprise ecosystem
+by [Swell Consultancy Limited](https://swell-consultancy.com/).
+
+The package can be used independently without consultancy services.
+For professional architecture and engineering assistance, contact
+[Keith Mifsud](https://keith-mifsud.me/collaborate/) or
+[Swell Consultancy](https://swell-consultancy.com/).
+
+## License
+
+Swell Container is licensed under the [Apache License 2.0](./LICENSE).
 
 ## Releases
 
